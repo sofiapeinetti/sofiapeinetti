@@ -16,8 +16,6 @@ Here are some ideas to get you started:
 
 🎓 Ingeniera en Computación de la Universidad Nacional de La Plata.
 
-💻 Apasionada por el desarrollo backend, con experiencia principalmente en Python y en proceso de profundización en Node.js.
-
 🚀 Buscando oportunidades como desarrolladora backend junior.
 
 ## 🛠️ Tecnologías y Herramientas
@@ -44,8 +42,6 @@ Here are some ideas to get you started:
 ## Hi there 👋 I'm Sofía Martín Peinetti
 
 🎓 Computer Engineer graduated from the National University of La Plata (UNLP), Argentina.
-
-💻 Passionate about backend development, with solid experience in Python and currently deepening my knowledge in Node.js.
 
 🚀 Actively looking for junior backend developer opportunities where I can contribute with my technical skills and continue learning in collaborative environments.
 
